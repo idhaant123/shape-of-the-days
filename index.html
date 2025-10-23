@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shape of the Day</title>
+    <meta name="description" content="Daily observations from a human lens — by idhaantt. A space for reflections, stories, and small human moments.">
+    <meta property="og:title" content="The Shape of the Day">
+    <meta property="og:description" content="Daily observations from a human lens — by idhaantt.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/300x300.png?text=The+Shape+of+the+Day">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white border-b border-gray-200">
+        <nav class="max-w-4xl mx-auto px-4 py-5 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900">The Shape of the Day</h1>
+                <p class="text-sm text-gray-500">Daily observations from a human lens.</p>
+            </div>
+            <div>
+                <button id="about-btn" class="text-gray-600 hover:text-gray-900 font-medium rounded-lg px-3 py-2 transition-colors">About</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto p-4 md:p-8 mt-6 space-y-12">
+
+        <!-- Blog posts kept as in the original -->
+        <article class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-200 fade-in">
+            <header>
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">The Man in the Grey Shirt</h2>
+                <p class="text-sm text-gray-500 mb-4">October 23, 2025 • Observations</p>
+            </header>
+            <div class="space-y-4 text-gray-700 text-base md:text-lg leading-relaxed">
+                <p>He sits in the corner of the coffee shop every morning. Same time, 7:15 AM. Same drink, black coffee. Same table...</p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="text-center p-10 mt-12 border-t border-gray-200">
+        <p class="text-sm text-gray-500">© 2025 The Shape of the Day · built by <a href="https://instagram.com/idhaanttttt" target="_blank" class="text-blue-600 hover:text-blue-800">@idhaantt ✦</a></p>
+    </footer>
+
+</body>
+</html>
